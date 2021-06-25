@@ -1,8 +1,6 @@
-# What's new in v2.6.0
-
 A list of new features in Caliper v2.6.0.
 
-## New ConfigManager recipes for CUDA profiling
+# New ConfigManager recipes for CUDA profiling
 
 Profile CUDA GPU activities such as memory copies and kernels with the `cuda-activity-profile` and `cuda-activity-report` configs. This example output for cuda-activity-report shows GPU time spent in various CUDA kernels:
 
@@ -31,7 +29,7 @@ timestep_loop
 
 Learn more about CUDA profiling in the [CUDA profiling how-to](https://software.llnl.gov/Caliper/CUDA.html).
 
-## OpenMP profiling with the OpenMP tools interface
+# OpenMP profiling with the OpenMP tools interface
 
 Caliper v2.6.0 introduces basic support for profiling CPU-side OpenMP constructs like, parallel regions and workshare constructs, with the OpenMP tools interface (OMPT). Note that only OpenMP 5.1 compliant compilers like clang v9+ support OMPT. When OMPT support is available, Caliper provides the `openmp-report` config. Here is example output showing the time spent in OpenMP workshare regions and barriers:
 
@@ -44,7 +42,7 @@ main                 0.005122     0.027660 85.969388 14.030612
 
 Learn more about OpenMP profiling in the [OpenMP profiling how-to](https://software.llnl.gov/Caliper/OpenMP.html).
 
-## Write ConfigManager reports into user-defined C++ streams
+# Write ConfigManager reports into user-defined C++ streams
 
 There is a new API to write ConfigManager reports into user-defined C++ streams:
 
@@ -59,4 +57,3 @@ channel->collective_flush(std::ostream, MPI_COMM_WORLD);
 ```
 
 Find a more detailed example program [here](../blob/master/examples/apps/collective-output-channel.cpp).
-
